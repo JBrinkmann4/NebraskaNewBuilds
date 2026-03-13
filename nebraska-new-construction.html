@@ -1,0 +1,1284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nebraska New Construction | Your Expert Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1e1e1e;
+    --navy-mid: #2a2a2a;
+    --gold: #c9a84c;
+    --gold-light: #e2c47a;
+    --cream: #f5f5f5;
+    --white: #ffffff;
+    --silver: #e8e8e8;
+    --silver-mid: #c8c8c8;
+    --silver-dark: #a0a0a0;
+    --gray-100: #f0f0f0;
+    --gray-300: #d4d4d4;
+    --gray-500: #888888;
+    --gray-700: #444444;
+    --text: #1e1e1e;
+    --radius: 6px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'DM Serif Display', serif;
+    line-height: 1.2;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(22,22,22,0.97);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,.2);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 48px;
+    height: 68px;
+  }
+
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    color: var(--white);
+    font-size: 1.2rem;
+    letter-spacing: .02em;
+  }
+
+  .nav-logo span { color: var(--gold); }
+
+  .nav-links { display: flex; gap: 36px; list-style: none; }
+
+  .nav-links a {
+    color: rgba(255,255,255,.8);
+    text-decoration: none;
+    font-size: .875rem;
+    font-weight: 500;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+    transition: color .2s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: #1a1a1a !important;
+    padding: 10px 24px;
+    border-radius: var(--radius);
+    font-weight: 600 !important;
+    box-shadow: 0 2px 12px rgba(201,168,76,.3);
+    transition: opacity .2s, box-shadow .2s !important;
+  }
+
+  .nav-cta:hover { opacity: .9; box-shadow: 0 4px 18px rgba(201,168,76,.45); color: #1a1a1a !important; }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 50%, #1a1a1a 100%);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding-top: 68px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg-pattern {
+    position: absolute; inset: 0;
+    background-image:
+      linear-gradient(rgba(201,168,76,.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(201,168,76,.07) 1px, transparent 1px),
+      radial-gradient(ellipse at 20% 80%, rgba(201,168,76,.06) 0%, transparent 50%),
+      radial-gradient(ellipse at 80% 20%, rgba(200,200,200,.04) 0%, transparent 50%);
+    background-size: 60px 60px, 60px 60px, 100% 100%, 100% 100%;
+  }
+
+  .hero-content {
+    padding: 80px 60px 80px 80px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    background: rgba(201,168,76,.12);
+    border: 1px solid rgba(201,168,76,.35);
+    color: var(--gold-light);
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 100px;
+    margin-bottom: 28px;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    box-shadow: 0 0 8px rgba(201,168,76,.7);
+  }
+
+  .hero-title {
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    color: var(--white);
+    margin-bottom: 24px;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-subtitle {
+    color: rgba(255,255,255,.7);
+    font-size: 1.1rem;
+    max-width: 480px;
+    margin-bottom: 44px;
+    font-weight: 300;
+  }
+
+  .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: #1a1a1a;
+    padding: 15px 32px;
+    border-radius: var(--radius);
+    font-weight: 600;
+    font-size: .95rem;
+    text-decoration: none;
+    letter-spacing: .02em;
+    transition: opacity .2s, transform .15s;
+    display: inline-block;
+    box-shadow: 0 4px 20px rgba(201,168,76,.35);
+  }
+
+  .btn-primary:hover { opacity: .9; transform: translateY(-2px); box-shadow: 0 8px 28px rgba(201,168,76,.45); }
+
+  .btn-outline {
+    border: 1px solid rgba(200,200,200,.3);
+    color: rgba(255,255,255,.85);
+    padding: 15px 32px;
+    border-radius: var(--radius);
+    font-weight: 500;
+    font-size: .95rem;
+    text-decoration: none;
+    transition: border-color .2s, background .2s, color .2s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: var(--silver-mid); background: rgba(255,255,255,.06); color: var(--white); }
+
+  .hero-stats-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-top: 56px;
+    padding-top: 40px;
+    border-top: 1px solid rgba(255,255,255,.1);
+  }
+
+  .hero-stats {
+    display: flex;
+    gap: 36px;
+    flex-shrink: 0;
+  }
+
+  .stat-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2rem;
+    color: var(--gold);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: .8rem;
+    color: rgba(255,255,255,.55);
+    text-transform: uppercase;
+    letter-spacing: .06em;
+    margin-top: 4px;
+  }
+
+  .hero-image-panel {
+    position: relative;
+    height: 100%;
+    min-height: 100vh;
+    overflow: hidden;
+  }
+
+  .hero-image-panel img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    opacity: .55;
+  }
+
+  .hero-image-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(to right, #1a1a1a 0%, rgba(26,26,26,.4) 50%, transparent 100%);
+  }
+
+  .hero-card {
+    background: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 10px;
+    padding: 18px 24px;
+    box-shadow: 0 8px 32px rgba(0,0,0,.25);
+    flex-shrink: 0;
+    margin-left: 96px;
+  }
+
+  .hero-card-label {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 6px;
+  }
+
+  .hero-card-val {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.5rem;
+    color: #1e1e1e;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+
+  .hero-card-sub {
+    font-size: .8rem;
+    color: var(--gray-500);
+  }
+
+  /* ── SECTION SHELL ── */
+  section { scroll-margin-top: 68px; }
+
+  .section-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 40px;
+  }
+
+  .section-tag {
+    display: inline-block;
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .section-title {
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    color: #1e1e1e;
+    margin-bottom: 16px;
+  }
+
+  .section-lead {
+    font-size: 1.05rem;
+    color: var(--gray-500);
+    max-width: 580px;
+    font-weight: 300;
+  }
+
+  .section-header { margin-bottom: 56px; }
+
+  /* ── STEP GUIDE ── */
+  #guide {
+    background: linear-gradient(180deg, #f8f8f8 0%, #efefef 100%);
+    padding: 100px 0;
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--gray-300);
+    border: 1px solid var(--gray-300);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(0,0,0,.08);
+  }
+
+  .step-card {
+    background: var(--white);
+    padding: 40px;
+    position: relative;
+    transition: background .2s;
+  }
+
+  .step-card:hover { background: #fafafa; }
+
+  .step-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 3.5rem;
+    color: rgba(201,168,76,.15);
+    line-height: 1;
+    position: absolute;
+    top: 28px; right: 36px;
+  }
+
+  .step-icon {
+    width: 44px; height: 44px;
+    background: linear-gradient(135deg, #2a2a2a, #1a1a1a);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  }
+
+  .step-card h3 {
+    font-size: 1.2rem;
+    color: #1e1e1e;
+    margin-bottom: 10px;
+  }
+
+  .step-card p {
+    font-size: .9rem;
+    color: var(--gray-500);
+    line-height: 1.7;
+  }
+
+  .step-detail {
+    margin-top: 14px;
+    padding-top: 14px;
+    border-top: 1px solid var(--gray-100);
+    font-size: .82rem;
+    color: var(--gold);
+    font-weight: 600;
+    letter-spacing: .03em;
+  }
+
+  /* ── COST SECTION ── */
+  #costs {
+    padding: 100px 0;
+    background: linear-gradient(180deg, #ffffff 0%, #f4f4f4 100%);
+  }
+
+  .costs-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 64px;
+    align-items: start;
+  }
+
+  .costs-intro h2 { margin-bottom: 20px; }
+
+  .costs-intro p { color: var(--gray-500); font-size: .95rem; margin-bottom: 28px; }
+
+  .costs-callout {
+    background: linear-gradient(135deg, #1e1e1e, #2d2d2d);
+    color: var(--white);
+    padding: 28px 32px;
+    border-radius: 10px;
+    margin-top: 32px;
+    border: 1px solid rgba(201,168,76,.25);
+  }
+
+  .costs-callout-label {
+    font-size: .75rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  .costs-callout p { font-size: .9rem; color: rgba(255,255,255,.75); line-height: 1.6; }
+
+  .cost-table {
+    background: var(--white);
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--gray-300);
+    box-shadow: 0 8px 40px rgba(0,0,0,.07);
+  }
+
+  .cost-table-header {
+    background: linear-gradient(90deg, #1e1e1e, #2d2d2d);
+    padding: 16px 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+  }
+
+  .cost-table-header span {
+    font-size: .75rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,.6);
+  }
+
+  .cost-row {
+    padding: 18px 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    border-bottom: 1px solid var(--gray-300);
+    transition: background .15s;
+  }
+
+  .cost-row:last-child { border-bottom: none; }
+  .cost-row:hover { background: #f5f5f5; }
+
+  .cost-row-label {
+    font-weight: 500;
+    font-size: .9rem;
+    color: #1e1e1e;
+  }
+
+  .cost-row-range {
+    font-size: .9rem;
+    color: var(--gray-700);
+  }
+
+  .cost-row-note {
+    font-size: .8rem;
+    color: var(--gray-500);
+  }
+
+  .cost-total-row {
+    background: linear-gradient(90deg, #1e1e1e, #2d2d2d);
+    padding: 20px 28px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+  }
+
+  .cost-total-label {
+    font-family: 'DM Serif Display', serif;
+    color: var(--white);
+    font-size: 1rem;
+  }
+
+  .cost-total-range {
+    font-family: 'DM Serif Display', serif;
+    color: var(--gold);
+    font-size: 1.1rem;
+  }
+
+  .cost-total-note {
+    font-size: .8rem;
+    color: rgba(255,255,255,.5);
+    align-self: center;
+  }
+
+  /* ── RESOURCES ── */
+  #resources {
+    background: linear-gradient(135deg, #161616 0%, #222222 50%, #161616 100%);
+    padding: 100px 0;
+    border-top: 1px solid rgba(201,168,76,.15);
+    border-bottom: 1px solid rgba(201,168,76,.15);
+  }
+
+  #resources .section-title { color: var(--white); }
+
+  .resources-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  .resource-card {
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.08);
+    border-radius: 10px;
+    padding: 32px;
+    transition: background .2s, border-color .2s, transform .2s;
+    text-decoration: none;
+  }
+
+  .resource-card:hover {
+    background: rgba(201,168,76,.08);
+    border-color: rgba(201,168,76,.35);
+    transform: translateY(-2px);
+  }
+
+  .resource-icon {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .resource-card h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 8px;
+  }
+
+  .resource-card p {
+    font-size: .85rem;
+    color: rgba(255,255,255,.55);
+    line-height: 1.6;
+  }
+
+  .resource-link {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: .8rem;
+    font-weight: 600;
+    color: var(--gold);
+    margin-top: 16px;
+    letter-spacing: .03em;
+  }
+
+  /* ── BUILDERS ── */
+  #builders {
+    padding: 100px 0;
+    background: #f8f8f8;
+  }
+
+  .builders-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 64px;
+  }
+
+  .builders-intro p { color: var(--gray-500); font-size: .95rem; }
+
+  .builders-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .builder-card {
+    background: var(--white);
+    border: 1px solid var(--gray-300);
+    border-radius: 10px;
+    overflow: hidden;
+    transition: box-shadow .2s, transform .2s;
+  }
+
+  .builder-card:hover {
+    box-shadow: 0 16px 48px rgba(0,0,0,.12);
+    transform: translateY(-3px);
+  }
+
+  .builder-card-header {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d);
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .builder-logo {
+    width: 48px; height: 48px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.2rem;
+    color: #1a1a1a;
+    font-weight: 700;
+    flex-shrink: 0;
+  }
+
+  .builder-name {
+    font-family: 'DM Serif Display', serif;
+    color: var(--white);
+    font-size: 1.05rem;
+    line-height: 1.2;
+  }
+
+  .builder-location {
+    font-size: .78rem;
+    color: rgba(255,255,255,.5);
+    margin-top: 2px;
+  }
+
+  .builder-body { padding: 24px; }
+
+  .builder-tag-row {
+    display: flex; flex-wrap: wrap; gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  .builder-tag {
+    background: var(--silver);
+    color: #444;
+    font-size: .75rem;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 100px;
+    letter-spacing: .02em;
+    border: 1px solid var(--gray-300);
+  }
+
+  .builder-price {
+    font-size: .85rem;
+    color: var(--gray-500);
+    margin-bottom: 12px;
+  }
+
+  .builder-price strong {
+    color: #1e1e1e;
+    font-weight: 600;
+  }
+
+  .builder-plans {
+    font-size: .85rem;
+    color: var(--gray-500);
+    padding-top: 12px;
+    border-top: 1px solid var(--gray-100);
+  }
+
+  .builder-plans strong { color: var(--gold); }
+
+  /* ── CTA BANNER ── */
+  #contact {
+    background: linear-gradient(135deg, #161616 0%, #252525 60%, #161616 100%);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #contact::before {
+    content: '';
+    position: absolute;
+    right: -120px; top: -120px;
+    width: 600px; height: 600px;
+    background: radial-gradient(circle, rgba(201,168,76,.1) 0%, transparent 65%);
+  }
+
+  #contact::after {
+    content: '';
+    position: absolute;
+    left: -80px; bottom: -80px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(200,200,200,.04) 0%, transparent 65%);
+  }
+
+  .cta-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .cta-text h2 {
+    color: var(--white);
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    margin-bottom: 20px;
+  }
+
+  .cta-text p {
+    color: rgba(255,255,255,.65);
+    font-size: 1rem;
+    margin-bottom: 32px;
+  }
+
+  .cta-features { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+
+  .cta-features li {
+    display: flex; align-items: center; gap: 12px;
+    color: rgba(255,255,255,.75);
+    font-size: .9rem;
+  }
+
+  .cta-features li::before {
+    content: '';
+    width: 20px; height: 20px;
+    background: rgba(201,168,76,.15);
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none'%3E%3Cpath d='M5 10l3.5 3.5L15 7' stroke='%23c9a84c' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-size: contain;
+  }
+
+  .cta-form {
+    background: var(--white);
+    border-radius: 10px;
+    padding: 40px;
+    border: 1px solid rgba(201,168,76,.15);
+    box-shadow: 0 20px 60px rgba(0,0,0,.25);
+  }
+
+  .cta-form h3 {
+    font-size: 1.3rem;
+    color: #1e1e1e;
+    margin-bottom: 24px;
+  }
+
+  .form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+  }
+
+  .form-group label {
+    font-size: .8rem;
+    font-weight: 600;
+    color: #1e1e1e;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    border: 1px solid var(--gray-300);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: .9rem;
+    color: var(--text);
+    outline: none;
+    transition: border-color .2s;
+    background: var(--white);
+  }
+
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(201,168,76,.12);
+  }
+
+  .form-group textarea { resize: vertical; min-height: 80px; }
+
+  .form-submit {
+    width: 100%;
+    background: linear-gradient(135deg, #1e1e1e, #333);
+    color: var(--white);
+    border: none;
+    padding: 15px;
+    border-radius: var(--radius);
+    font-family: 'DM Sans', sans-serif;
+    font-size: .95rem;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: .04em;
+    transition: background .2s, transform .15s;
+  }
+
+  .form-submit:hover {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: #1e1e1e;
+    transform: translateY(-1px);
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #0f0f0f;
+    padding: 48px 0;
+    text-align: center;
+    border-top: 1px solid rgba(201,168,76,.15);
+  }
+
+  .footer-logo {
+    font-family: 'DM Serif Display', serif;
+    color: var(--white);
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+
+  .footer-logo span { color: var(--gold); }
+
+  footer p {
+    font-size: .82rem;
+    color: rgba(255,255,255,.35);
+  }
+
+  footer a { color: var(--gold); text-decoration: none; }
+
+  /* ── UTILITY ── */
+  .gold-line {
+    width: 40px; height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    margin-bottom: 20px;
+    border-radius: 2px;
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Nebraska <span>New Builds</span></div>
+  <ul class="nav-links">
+    <li><a href="#guide">Build Guide</a></li>
+    <li><a href="#costs">Costs</a></li>
+    <li><a href="#builders">Builders</a></li>
+    <li><a href="#resources">Resources</a></li>
+    <li><a href="#contact" class="nav-cta">Get Started</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Nebraska New Construction Specialist</div>
+    <h1 class="hero-title">
+      Build Your Dream Home<br>
+      <em>The Right Way</em><br>
+      in Nebraska
+    </h1>
+    <p class="hero-subtitle">
+      Expert guidance from lot selection to closing day. I help buyers navigate every step of the new construction process so you get the home you want — at the right price.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">Work With Me</a>
+      <a href="#guide" class="btn-outline">See the Process</a>
+    </div>
+    <div class="hero-stats-row">
+      <div class="hero-stats">
+        <div>
+          <div class="stat-num">200+</div>
+          <div class="stat-label">New Builds Closed</div>
+        </div>
+        <div>
+          <div class="stat-num">12+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div>
+          <div class="stat-num">30+</div>
+          <div class="stat-label">Builder Relationships</div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-label">Nebraska Avg. New Build</div>
+        <div class="hero-card-val">$285K–$520K</div>
+        <div class="hero-card-sub">Depending on market &amp; builder</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-image-panel">
+    <img src="https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=900&q=80" alt="New construction home in Nebraska" />
+    <div class="hero-image-overlay"></div>
+  </div>
+</section>
+
+<!-- STEP GUIDE -->
+<section id="guide">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="gold-line"></div>
+      <span class="section-tag">The Process</span>
+      <h2 class="section-title">Your Step-by-Step Build Guide</h2>
+      <p class="section-lead">New construction is a different process than buying an existing home. Here's what to expect from start to move-in day.</p>
+    </div>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <div class="step-icon">🏦</div>
+        <h3>Get Pre-Approved for Financing</h3>
+        <p>Before touring model homes, secure a pre-approval letter. Construction loans and traditional mortgages work differently — we'll walk through your options including one-time-close construction loans popular in Nebraska.</p>
+        <div class="step-detail">💡 Construction-to-permanent loans save you from two closings</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <div class="step-icon">📍</div>
+        <h3>Choose Your Lot & Community</h3>
+        <p>Location matters as much as the home itself. We'll evaluate neighborhoods in Omaha, Lincoln, Elkhorn, Papillion, and surrounding areas — weighing schools, commute, and future resale value.</p>
+        <div class="step-detail">💡 Corner lots & cul-de-sacs often carry premiums of $5K–$20K</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <div class="step-icon">📐</div>
+        <h3>Select a Floor Plan & Builder</h3>
+        <p>Match your lifestyle to the right floor plan. Ranch? Two-story? Open concept? I've toured hundreds of model homes across Nebraska and can guide you to builders with strong track records.</p>
+        <div class="step-detail">💡 I represent you — at no cost to you — with every builder</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">04</div>
+        <div class="step-icon">🎨</div>
+        <h3>Design Center Selections</h3>
+        <p>This is the fun part — and the expensive part. Cabinet finishes, flooring, countertops, and fixtures all add up fast. I'll help you identify which upgrades add resale value and which to skip.</p>
+        <div class="step-detail">💡 Structural upgrades > cosmetic upgrades for resale value</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">05</div>
+        <div class="step-icon">🔨</div>
+        <h3>Construction Phase</h3>
+        <p>Your home typically takes 4–9 months to build in Nebraska. I coordinate walkthroughs at key milestones — framing, pre-drywall, and pre-closing — to catch issues before they're buried in walls.</p>
+        <div class="step-detail">💡 A third-party inspector at pre-drywall is always worth it</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">06</div>
+        <div class="step-icon">🔑</div>
+        <h3>Final Walkthrough & Closing</h3>
+        <p>We walk the completed home with a detailed punch list before you sign. Your builder warranty (typically 1-year on workmanship, 10-year structural) kicks in on closing day — and I'll make sure you understand it.</p>
+        <div class="step-detail">💡 Document everything on your punch list in writing</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COSTS -->
+<section id="costs">
+  <div class="section-inner">
+    <div class="costs-layout">
+      <div class="costs-intro">
+        <div class="gold-line"></div>
+        <span class="section-tag">Budget Breakdown</span>
+        <h2 class="section-title">What Does It Really Cost to Build in Nebraska?</h2>
+        <p>Nebraska is one of the more affordable states for new construction — but costs vary significantly by market, builder, and the choices you make in the design center.</p>
+        <p>The numbers below reflect 2024 data across the greater Omaha and Lincoln metro areas for single-family new construction.</p>
+        <div class="costs-callout">
+          <div class="costs-callout-label">Why You Need a Buyer's Agent</div>
+          <p>Builder sales agents work for the builder — not for you. I negotiate on your behalf, review contracts, and identify red flags. And my services cost you nothing; the builder pays my commission.</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="cost-table">
+          <div class="cost-table-header">
+            <span>Cost Item</span>
+            <span>Typical Range</span>
+            <span>Notes</span>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Base Home Price</div>
+            <div class="cost-row-range">$220K – $480K</div>
+            <div class="cost-row-note">Varies by sq ft & builder</div>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Lot Premium</div>
+            <div class="cost-row-range">$0 – $35K</div>
+            <div class="cost-row-note">Corner, walkout, cul-de-sac</div>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Design Center Upgrades</div>
+            <div class="cost-row-range">$15K – $80K</div>
+            <div class="cost-row-note">Avg buyer spends ~$35K</div>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Structural Options</div>
+            <div class="cost-row-range">$5K – $40K</div>
+            <div class="cost-row-note">Finished basement, 3-car garage</div>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Closing Costs</div>
+            <div class="cost-row-range">$4K – $12K</div>
+            <div class="cost-row-note">Often negotiable with builders</div>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Third-Party Inspection</div>
+            <div class="cost-row-range">$400 – $700</div>
+            <div class="cost-row-note">Highly recommended</div>
+          </div>
+          <div class="cost-row">
+            <div class="cost-row-label">Landscaping (Phase 1)</div>
+            <div class="cost-row-range">$3K – $15K</div>
+            <div class="cost-row-note">Often not included in base</div>
+          </div>
+          <div class="cost-total-row">
+            <div class="cost-total-label">All-In Total</div>
+            <div class="cost-total-range">$250K – $650K+</div>
+            <div class="cost-total-note">Market & selection dependent</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILDERS -->
+<section id="builders">
+  <div class="section-inner">
+    <div class="builders-intro">
+      <div>
+        <div class="gold-line"></div>
+        <span class="section-tag">Local Builders & Floor Plans</span>
+        <h2 class="section-title">Top Nebraska Homebuilders</h2>
+      </div>
+      <div>
+        <p>Nebraska has a strong local building market alongside national names. Each builder offers a different mix of price points, floor plans, and communities. I work with all of them and can help you compare apples to apples.</p>
+      </div>
+    </div>
+
+    <div class="builders-grid">
+      <div class="builder-card">
+        <div class="builder-card-header">
+          <div class="builder-logo">BW</div>
+          <div>
+            <div class="builder-name">BW Homes</div>
+            <div class="builder-location">Omaha, Lincoln, Elkhorn</div>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-tag-row">
+            <span class="builder-tag">Ranch</span>
+            <span class="builder-tag">Two-Story</span>
+            <span class="builder-tag">Custom</span>
+          </div>
+          <div class="builder-price">Starting from <strong>$280K</strong></div>
+          <p style="font-size:.85rem;color:var(--gray-500);">Known for quality craftsmanship and flexible customization. Strong warranty program and responsive customer service.</p>
+          <div class="builder-plans">Floor plans: <strong>40+ designs</strong> from 1,400–4,200 sq ft</div>
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <div class="builder-card-header">
+          <div class="builder-logo">HD</div>
+          <div>
+            <div class="builder-name">Hartland Homes</div>
+            <div class="builder-location">Lincoln & Surrounding Areas</div>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-tag-row">
+            <span class="builder-tag">Entry-Level</span>
+            <span class="builder-tag">Move-Up</span>
+            <span class="builder-tag">Ranch</span>
+          </div>
+          <div class="builder-price">Starting from <strong>$235K</strong></div>
+          <p style="font-size:.85rem;color:var(--gray-500);">Lincoln's longest-running homebuilder. Great value for first-time buyers. Efficient build timelines and strong community relationships.</p>
+          <div class="builder-plans">Floor plans: <strong>28+ designs</strong> from 1,200–3,600 sq ft</div>
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <div class="builder-card-header">
+          <div class="builder-logo">SH</div>
+          <div>
+            <div class="builder-name">Silverhawk Builders</div>
+            <div class="builder-location">Sarpy County, Papillion, Gretna</div>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-tag-row">
+            <span class="builder-tag">Luxury</span>
+            <span class="builder-tag">Semi-Custom</span>
+            <span class="builder-tag">Walkout</span>
+          </div>
+          <div class="builder-price">Starting from <strong>$380K</strong></div>
+          <p style="font-size:.85rem;color:var(--gray-500);">Premium finishes standard. Specializes in Sarpy County developments with excellent school districts and walkout basement lots.</p>
+          <div class="builder-plans">Floor plans: <strong>22+ designs</strong> from 2,000–5,000 sq ft</div>
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <div class="builder-card-header">
+          <div class="builder-logo">DR</div>
+          <div>
+            <div class="builder-name">D.R. Horton</div>
+            <div class="builder-location">Omaha Metro Wide</div>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-tag-row">
+            <span class="builder-tag">Express</span>
+            <span class="builder-tag">Value</span>
+            <span class="builder-tag">Quick Move-In</span>
+          </div>
+          <div class="builder-price">Starting from <strong>$220K</strong></div>
+          <p style="font-size:.85rem;color:var(--gray-500);">America's largest builder with a strong Nebraska presence. Faster timelines and spec homes available. Great for buyers needing to move quickly.</p>
+          <div class="builder-plans">Floor plans: <strong>50+ designs</strong> from 1,000–3,200 sq ft</div>
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <div class="builder-card-header">
+          <div class="builder-logo">RR</div>
+          <div>
+            <div class="builder-name">Richland Homes</div>
+            <div class="builder-location">West Omaha, Elkhorn, Bennington</div>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-tag-row">
+            <span class="builder-tag">Move-Up</span>
+            <span class="builder-tag">Two-Story</span>
+            <span class="builder-tag">Energy Star</span>
+          </div>
+          <div class="builder-price">Starting from <strong>$310K</strong></div>
+          <p style="font-size:.85rem;color:var(--gray-500);">Energy-efficient builds with smart home packages standard. Popular in West Omaha for families prioritizing schools and neighborhood amenities.</p>
+          <div class="builder-plans">Floor plans: <strong>35+ designs</strong> from 1,600–4,000 sq ft</div>
+        </div>
+      </div>
+
+      <div class="builder-card">
+        <div class="builder-card-header">
+          <div class="builder-logo">ML</div>
+          <div>
+            <div class="builder-name">Millard Luxury Homes</div>
+            <div class="builder-location">West Omaha, Chalco, Millard</div>
+          </div>
+        </div>
+        <div class="builder-body">
+          <div class="builder-tag-row">
+            <span class="builder-tag">Luxury</span>
+            <span class="builder-tag">Full Custom</span>
+            <span class="builder-tag">Design-Forward</span>
+          </div>
+          <div class="builder-price">Starting from <strong>$500K</strong></div>
+          <p style="font-size:.85rem;color:var(--gray-500);">Full custom design process with dedicated project managers. For buyers who want a truly unique home with no compromises on finishes or design.</p>
+          <div class="builder-plans">Floor plans: <strong>Fully custom</strong> — your vision from scratch</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESOURCES -->
+<section id="resources">
+  <div class="section-inner">
+    <div class="section-header">
+      <div class="gold-line"></div>
+      <span class="section-tag">Nebraska Resources</span>
+      <h2 class="section-title" style="color:var(--white);">Local Tools & Resources</h2>
+      <p class="section-lead" style="color:rgba(255,255,255,.6);">Everything you need to research, plan, and move forward with your Nebraska new construction purchase.</p>
+    </div>
+
+    <div class="resources-grid">
+      <a class="resource-card" href="https://www.nebraska.gov/" target="_blank">
+        <span class="resource-icon">🏛️</span>
+        <h3>Nebraska Real Estate Commission</h3>
+        <p>Verify agent licenses, access consumer guides, and understand your rights as a new construction buyer in Nebraska.</p>
+        <div class="resource-link">Visit site →</div>
+      </a>
+      <a class="resource-card" href="https://www.omahamls.com/" target="_blank">
+        <span class="resource-icon">🗺️</span>
+        <h3>Greater Omaha MLS</h3>
+        <p>Search active new construction listings, track price history, and explore communities across the Omaha metro area.</p>
+        <div class="resource-link">Search listings →</div>
+      </a>
+      <a class="resource-card" href="https://www.nifa.org/" target="_blank">
+        <span class="resource-icon">💰</span>
+        <h3>NIFA – Nebraska Finance Authority</h3>
+        <p>First-time buyer programs, down payment assistance, and below-market interest rate loans available to qualifying Nebraska buyers.</p>
+        <div class="resource-link">Check eligibility →</div>
+      </a>
+      <a class="resource-card" href="https://www.nebraskaschoolratings.org/" target="_blank">
+        <span class="resource-icon">🎓</span>
+        <h3>Nebraska School Ratings</h3>
+        <p>Compare public school performance across districts before choosing your community. Critical for families with school-age children.</p>
+        <div class="resource-link">Compare schools →</div>
+      </a>
+      <a class="resource-card" href="https://www.ci.lincoln.ne.us/us/city/build" target="_blank">
+        <span class="resource-icon">📋</span>
+        <h3>Building Permits & Inspections</h3>
+        <p>Access Lincoln and Omaha city portals to track your builder's permit status and scheduled inspections during construction.</p>
+        <div class="resource-link">Track permits →</div>
+      </a>
+      <a class="resource-card" href="#contact">
+        <span class="resource-icon">🤝</span>
+        <h3>Work With a Buyer's Agent (Free)</h3>
+        <p>Builder sales reps work for the builder. I work for you — at no cost, since builders pay buyer's agent commissions on new construction.</p>
+        <div class="resource-link">Get started free →</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <div class="cta-layout">
+      <div class="cta-text">
+        <div class="gold-line"></div>
+        <span class="section-tag" style="color:var(--gold);">Let's Connect</span>
+        <h2>Ready to Start Your New Construction Journey?</h2>
+        <p>Whether you're just exploring or ready to sign a purchase agreement, I'm here to guide you. My services as your buyer's agent cost you nothing on new construction.</p>
+        <ul class="cta-features">
+          <li>Free consultation — no obligation</li>
+          <li>I negotiate with builders on your behalf</li>
+          <li>Access to pre-market and spec home inventory</li>
+          <li>Builder contract review and red flag identification</li>
+          <li>Coordination of third-party inspections</li>
+          <li>Support from first showing through closing day</li>
+        </ul>
+      </div>
+      <div class="cta-form">
+        <h3>Get in Touch</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>First Name</label>
+            <input type="text" placeholder="Jane">
+          </div>
+          <div class="form-group">
+            <label>Last Name</label>
+            <input type="text" placeholder="Smith">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="jane@email.com">
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" placeholder="(402) 555-0100">
+        </div>
+        <div class="form-group">
+          <label>Budget Range</label>
+          <select>
+            <option>Under $275K</option>
+            <option>$275K – $350K</option>
+            <option>$350K – $450K</option>
+            <option>$450K – $600K</option>
+            <option>$600K+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Area of Interest</label>
+          <select>
+            <option>Omaha Metro</option>
+            <option>Lincoln</option>
+            <option>Elkhorn / Bennington</option>
+            <option>Papillion / Sarpy County</option>
+            <option>Gretna / Millard</option>
+            <option>Not sure yet</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Tell me about your dream home</label>
+          <textarea placeholder="Ranch or two-story? Basement? Timeline? Anything helps..."></textarea>
+        </div>
+        <button class="form-submit">Send My Information →</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Nebraska <span>New Builds</span></div>
+  <p>Your trusted new construction specialist across Nebraska's fastest-growing communities.</p>
+  <p style="margin-top:12px;">© 2025 Nebraska New Builds · <a href="#contact">Contact</a> · All information is for educational purposes. Prices and availability vary.</p>
+</footer>
+
+</body>
+</html>
